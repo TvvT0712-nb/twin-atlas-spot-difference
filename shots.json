@@ -1,0 +1,6 @@
+[
+  { "name": "1-harbour.png", "query": "?shot=cover" },
+  { "name": "2-market.png", "query": "?shot=market" },
+  { "name": "3-station.png", "query": "?shot=station" },
+  { "name": "4-observatory.png", "query": "?shot=observatory" }
+]
